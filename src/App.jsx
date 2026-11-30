@@ -25,7 +25,7 @@ function ProductList() {
   const q = params.get('q') || '';
   const category = params.get('category') || '';
   const status = params.get('status') || '';
-  const { data: products, loading, error, retry } = useProductSearch({ q, category, status, page, limit: LIMIT });
+  const { data: products, loading, error, retry } = useProductSearch({ q, category, status, limit: LIMIT });
   const navigate = useNavigate();
   const location = useLocation();
 
