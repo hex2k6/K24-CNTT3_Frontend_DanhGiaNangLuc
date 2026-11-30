@@ -33,7 +33,7 @@ export default function ProductForm({ edit = false }) {
     <form className="panel product-form" data-testid="product-form" onSubmit={submit} noValidate>
       {pageError && <div className="form-alert" role="alert">{pageError}</div>}
       <div className="form-grid">
-        <Field label="Tên sản phẩm" name="name" error={errors.name}><input id="name" name="name" value={form.name} onChange={change} placeholder="Ví dụ: Bàn phím cơ K87" /></Field>
+        <Field label="Tên sản phẩm" name="name" error={errors.name}><input id="name" name="name" value={form.name} onChange={change} placeholder="Ví dụ: Chảo chống dính" /></Field>
         <Field label="SKU" name="sku" error={errors.sku}><input id="sku" name="sku" value={form.sku} onChange={change} placeholder="KEY-0001" /></Field>
         <Field label="Danh mục" name="category" error={errors.category}><select id="category" name="category" value={form.category} onChange={change}><option value="">Chọn danh mục</option>{categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select></Field>
         <Field label="Giá (₫)" name="price" error={errors.price}><input id="price" name="price" type="number" min="0" step="1" value={form.price} onChange={change} placeholder="0" /></Field>
